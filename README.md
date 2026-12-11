@@ -1,16 +1,19 @@
 ## well hello there👋
 
-<!--
-**merknktl/merknktl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year computer engineering student interested in **analytics engineering, MLOps, and model deployment**. I've implemented machine learning algorithms from scratch, and I'm learning how to design systems that can scale.
 
-Here are some ideas to get you started:
+My goal is to find patterns in raw data that help people make decisions and deploy tools they can use in their day-to-day work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Early Detection of Alzheimer's Disease
+
+An **end-to-end research prototype** for cognitive screening. I'm comparing models that use demographic data and measures of daily functioning, cognitive test scores, or a combination of both. The prototype is designed to show how cognitive scores change between visits.
+
+### Örüntü
+
+An **end-to-end café analytics prototype** that uses each café's own sales data to help owners decide which products to promote and when. It estimates how many additional units a café would need to sell at the discounted price to match its original gross profit.
+
+### Piyanist Hanem
+
+A platform for piano teachers to assess students' playing styles and evaluate their progress.
