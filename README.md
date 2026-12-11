@@ -10,10 +10,10 @@ I'm a final-year computer engineering student interested in **analytics engineer
 
 An **end-to-end research prototype** for cognitive screening. I'm comparing models that use demographic data and measures of daily functioning, cognitive test scores, or a combination of both. The prototype is designed to show how cognitive scores change between visits.
 
-### Örüntü
+### ☕ Örüntü
 
 An **end-to-end café analytics prototype** that uses each café's own sales data to help owners decide which products to promote and when. It estimates how many additional units a café would need to sell at the discounted price to match its original gross profit.
 
-### Piyanist Hanem
+### 🤝 Piyanist Hanem
 
 A platform for piano teachers to assess students' playing styles and evaluate their progress.
