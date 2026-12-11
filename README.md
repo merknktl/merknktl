@@ -9,8 +9,8 @@ I'm a final-year computer engineering student interested in **analytics engineer
 - Testing, documenting, and versioning datasets.
 - Implementing machine learning algorithms from scratch.
 - Getting started with model deployment tools.
-
-## 🔥🔥🔥🔥  Projects  🔥🔥🔥🔥 
+##
+   🔥🔥🔥🔥  Projects  🔥🔥🔥🔥 
 
 ### 🩺 Early Detection of Alzheimer's Disease ( University finishing project )
 
