@@ -2,7 +2,7 @@
 
 I'm a final-year computer engineering student interested in **analytics engineering, MLOps, and model deployment**. I've implemented machine learning algorithms from scratch, and I'm learning how to design systems that can scale.
 
-⚽ My goal is to find patterns in raw data that 'help people make decisions' and *Learning* to deploy software and machine learning models.
+⚽ My goal is to find patterns in raw data that 'help people make decisions' and *Learning* to deploy software and machine learning models. in this direction ı build a end-to-end projects
 
 ### 🛠️ Current Focus
 
