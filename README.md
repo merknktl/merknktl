@@ -6,7 +6,7 @@ I'm a final-year computer engineering student interested in **analytics engineer
 
 ## Projects🔥🔥🔥🔥 
 
-### Early Detection of Alzheimer's Disease
+### 🩺 Early Detection of Alzheimer's Disease
 
 An **end-to-end research prototype** for cognitive screening. I'm comparing models that use demographic data and measures of daily functioning, cognitive test scores, or a combination of both. The prototype is designed to show how cognitive scores change between visits.
 
