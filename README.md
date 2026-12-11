@@ -25,12 +25,7 @@ An **end-to-end café analytics prototype** that uses each café's own sales dat
 A platform for piano teachers to assess students' playing styles and evaluate their progress.
 
 ```mermaid
-flowchart TD
-    Raw[("Raw data")] --> Prepare["Prepare and validate data"]
-    Prepare --> Analyze["Analyze patterns"]
-    Prepare --> Model["Train and evaluate models"]
-    Analyze --> Deploy(["Build and deploy software"])
-    Model --> Deploy
+src="./phoenix%20%281%29.png"
 ```
 
 
