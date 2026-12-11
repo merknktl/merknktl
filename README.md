@@ -27,3 +27,5 @@ A platform for piano teachers to assess students' playing styles and evaluate th
 <img src="./phoenix%20%281%29.png" width="320" alt="Orange phoenix with outstretched wings">
   <img src="./phoenix.png" width="320">
 </p>
+
+![Data flow from raw data to software](./data-flow.gif)
