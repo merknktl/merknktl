@@ -25,5 +25,5 @@ An **end-to-end café analytics prototype** that uses each café's own sales dat
 A platform for piano teachers to assess students' playing styles and evaluate their progress.
 
 <img src="./phoenix%20%281%29.png" width="320" alt="Orange phoenix with outstretched wings">
-  <img src="./phoenix.png" width="320" alt="Orange phoenix with outstretched wings">
+  <img src="./phoenix.png" width="320">
 </p>
