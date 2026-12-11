@@ -23,3 +23,11 @@ An **end-to-end café analytics prototype** that uses each café's own sales dat
 ### 🤝 Piyanist Hanem
 
 A platform for piano teachers to assess students' playing styles and evaluate their progress.
+
+
+flowchart TD
+    Raw[("Raw data")] --> Prepare["Prepare and validate data"]
+    Prepare --> Analyze["Analyze patterns"]
+    Prepare --> Model["Train and evaluate models"]
+    Analyze --> Deploy(["Build and deploy software"])
+    Model --> Deploy
