@@ -30,6 +30,6 @@ src="./phoenix%20%281%29.png"
 
 
 A platform for piano teachers to assess students' playing styles and evaluate their progress.
-<p align="center">
+<img src="./phoenix%20%281%29.png" width="320" alt="Orange phoenix with outstretched wings">
   <img src="./phoenix.png" width="320" alt="Orange phoenix with outstretched wings">
 </p>
