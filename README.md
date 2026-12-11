@@ -4,7 +4,7 @@ I'm a final-year computer engineering student interested in **analytics engineer
 
 ⚽ My goal is to find patterns in raw data that help people make decisions and deploy tools they can use in their day-to-day work.
 
-##Projects🔥🔥🔥🔥 
+## Projects🔥🔥🔥🔥 
 
 ### Early Detection of Alzheimer's Disease
 
