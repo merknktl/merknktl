@@ -32,3 +32,9 @@ flowchart TD
     Analyze --> Deploy(["Build and deploy software"])
     Model --> Deploy
 ```
+
+
+A platform for piano teachers to assess students' playing styles and evaluate their progress.
+<p align="center">
+  <img src="./phoenix.png" width="320" alt="Orange phoenix with outstretched wings">
+</p>
