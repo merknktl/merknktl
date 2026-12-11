@@ -9,6 +9,7 @@ I'm a final-year computer engineering student interested in **analytics engineer
 - Testing, documenting, and versioning datasets.
 - Implementing machine learning algorithms from scratch.
 - Getting started with model deployment tools.
+- ![Data flow from raw data to software](./data-flow.gif)
 
 ## Projects🔥🔥🔥🔥 
 
@@ -24,6 +25,3 @@ An **end-to-end café analytics prototype** that uses each café's own sales dat
 
 A platform for piano teachers to assess students' playing styles and evaluate their progress.
 
-
-
-![Data flow from raw data to software](./data-flow.gif)
