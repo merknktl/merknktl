@@ -23,6 +23,8 @@ An **end-to-end café analytics prototype** that uses each café's own sales dat
 ### 🤝 Piyanist Hanem
 
 A platform for piano teachers to assess students' playing styles and evaluate their progress.
+.
+.
 
 
 ![Data flow from raw data to software](./data-flow.gif)
