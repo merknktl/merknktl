@@ -1,6 +1,6 @@
 ## hello my name is Erkan👋
 
-I'm a final-year computer engineering student interested in **analytics engineering, MLOps, LLM entegraitons and model deployment**. I've implemented machine learning algorithms from scratch, and I'm learning how to design systems that can scale.
+I'm a final-year computer engineering student interested in **analytics engineering, MLOps, LLM integraitons and model deployment**. I've implemented machine learning algorithms from scratch, and I'm learning how to design systems that can scale.
 
 ⚽ My goal is to find patterns in raw data that 'help people make decisions' and *Learning* to deploy software and machine learning models.    in this direction ı build  **end-to-end projects**
 
