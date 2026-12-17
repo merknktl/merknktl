@@ -1,4 +1,4 @@
-## well hello there👋
+## hello my name is Erkan👋
 
 I'm a final-year computer engineering student interested in **analytics engineering, MLOps, and model deployment**. I've implemented machine learning algorithms from scratch, and I'm learning how to design systems that can scale.
 
