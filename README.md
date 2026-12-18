@@ -46,4 +46,6 @@ A platform for piano teachers to assess students' playing styles and evaluate th
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 #
-![Data flow from raw data to software](./data-flow.gif)
+<hr>
+
+<img src="https://github.com/merknktl/merknktl/raw/main/data-flow.gif" width="1200" alt="Data Flow">
